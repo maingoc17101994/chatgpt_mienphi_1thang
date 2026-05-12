@@ -316,7 +316,8 @@ a:hover { text-decoration: underline; }
   overflow: hidden;
   box-shadow: var(--shadow);
 }
-.step-image img {
+.step-image img,
+.step-image .step-svg {
   display: block;
   width: 100%;
   height: auto;

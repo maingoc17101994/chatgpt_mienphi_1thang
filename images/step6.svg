@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'Inter','Segoe UI',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg6" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fef2f2"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <filter id="sh6" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <rect x="40" y="40" width="720" height="420" rx="14" fill="#ffffff" stroke="#e5e7eb" filter="url(#sh6)"/>
+  <rect x="40" y="40" width="720" height="36" rx="14" fill="#f3f4f6"/>
+  <rect x="40" y="60" width="720" height="16" fill="#f3f4f6"/>
+  <circle cx="62" cy="58" r="5" fill="#ef4444"/>
+  <circle cx="80" cy="58" r="5" fill="#f59e0b"/>
+  <circle cx="98" cy="58" r="5" fill="#10b981"/>
+  <rect x="300" y="50" width="220" height="18" rx="8" fill="#e5e7eb"/>
+  <text x="410" y="63" font-size="11" fill="#6b7280" text-anchor="middle">chatgpt.com/billing</text>
+
+  <!-- Settings sidebar -->
+  <rect x="40" y="76" width="200" height="384" fill="#f9fafb"/>
+  <text x="60" y="110" font-size="13" font-weight="700" fill="#111827">⚙ Cài đặt</text>
+  <rect x="56" y="130" width="168" height="30" rx="6" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="68" y="150" font-size="11" fill="#374151">👤 Tài khoản</text>
+  <rect x="56" y="166" width="168" height="30" rx="6" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="68" y="186" font-size="11" font-weight="700" fill="#991b1b">💳 Thanh toán</text>
+  <rect x="56" y="202" width="168" height="30" rx="6" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="68" y="222" font-size="11" fill="#374151">🔒 Bảo mật</text>
+  <rect x="56" y="238" width="168" height="30" rx="6" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="68" y="258" font-size="11" fill="#374151">🗂 Dữ liệu</text>
+
+  <!-- Main content -->
+  <text x="260" y="115" font-size="18" font-weight="700" fill="#111827">Cài đặt thanh toán</text>
+  <text x="260" y="135" font-size="11" fill="#6b7280">Quản lý đăng ký, hóa đơn và phương thức thanh toán</text>
+
+  <!-- Subscription card -->
+  <rect x="260" y="160" width="480" height="120" rx="12" fill="#f0fdf4" stroke="#a7f3d0"/>
+  <rect x="276" y="180" width="60" height="22" rx="11" fill="#10a37f"/>
+  <text x="306" y="195" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">ĐANG HOẠT ĐỘNG</text>
+  <text x="276" y="230" font-size="16" font-weight="700" fill="#065f46">Gói Plus (Dùng thử miễn phí)</text>
+  <text x="276" y="252" font-size="11" fill="#047857">Sẽ tự động gia hạn $20/tháng vào ngày 12/06/2026</text>
+  <text x="276" y="268" font-size="11" fill="#6b7280">Phương thức thanh toán: VISA •••• 3456</text>
+
+  <!-- Cancel button -->
+  <rect x="615" y="200" width="110" height="38" rx="8" fill="#ffffff" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="670" y="224" font-size="12" font-weight="700" fill="#ef4444" text-anchor="middle">Hủy gói</text>
+
+  <!-- Halo + cursor -->
+  <circle cx="670" cy="219" r="36" fill="none" stroke="#ef4444" stroke-width="2" opacity=".4">
+    <animate attributeName="r" values="36;46;36" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".4;0;.4" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(685 225)">
+    <path d="M0 0 L0 22 L6 17 L10 26 L14 24 L10 15 L18 14 Z" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  </g>
+
+  <!-- Payment method -->
+  <text x="260" y="312" font-size="13" font-weight="700" fill="#111827">Phương thức thanh toán</text>
+  <rect x="260" y="324" width="480" height="56" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <rect x="276" y="340" width="36" height="22" rx="3" fill="#1a1f71"/>
+  <text x="294" y="356" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">VISA</text>
+  <text x="326" y="356" font-size="12" font-weight="600" fill="#111827">VISA •••• 3456</text>
+  <text x="326" y="371" font-size="10" fill="#6b7280">Hết hạn 12/28</text>
+
+  <!-- Invoice history -->
+  <text x="260" y="412" font-size="13" font-weight="700" fill="#111827">Lịch sử hóa đơn</text>
+  <text x="260" y="430" font-size="11" fill="#6b7280">12/05/2026 · Dùng thử miễn phí · $0.00</text>
+</svg>

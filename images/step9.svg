@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'Inter','Segoe UI',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg9" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#fafaf9"/>
+    </linearGradient>
+    <filter id="sh9" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg9)"/>
+  <!-- Phone frame -->
+  <rect x="220" y="30" width="360" height="440" rx="40" fill="#111827"/>
+  <rect x="232" y="42" width="336" height="416" rx="32" fill="#ffffff"/>
+  <!-- Notch -->
+  <rect x="340" y="42" width="120" height="22" rx="11" fill="#111827"/>
+
+  <!-- Status bar -->
+  <text x="252" y="88" font-size="10" font-weight="700" fill="#111827">9:41</text>
+  <g transform="translate(522 80)" fill="#111827">
+    <rect x="0" y="0" width="18" height="9" rx="1"/>
+    <rect x="22" y="-1" width="11" height="11" rx="1"/>
+  </g>
+
+  <!-- Email header -->
+  <rect x="232" y="100" width="336" height="56" fill="#f9fafb"/>
+  <text x="252" y="124" font-size="14" font-weight="800" fill="#111827">Hộp thư đến</text>
+  <text x="252" y="142" font-size="10" fill="#6b7280">1 thư mới</text>
+  <circle cx="540" cy="128" r="14" fill="#10a37f"/>
+  <text x="540" y="132" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">A</text>
+
+  <!-- Email entry / highlighted -->
+  <rect x="232" y="156" width="336" height="84" fill="#ecfdf5"/>
+  <rect x="232" y="156" width="4" height="84" fill="#10a37f"/>
+  <circle cx="260" cy="180" r="14" fill="#10a37f"/>
+  <text x="260" y="184" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">GPT</text>
+  <text x="285" y="178" font-size="11" font-weight="700" fill="#111827">ChatGPT</text>
+  <text x="552" y="178" font-size="9" fill="#6b7280" text-anchor="end">vừa xong</text>
+  <text x="285" y="196" font-size="11" font-weight="700" fill="#111827">ChatGPT — Your Plan Will Not Renew</text>
+  <text x="285" y="214" font-size="10" fill="#6b7280">Kế hoạch của bạn sẽ không được làm mới…</text>
+  <circle cx="552" cy="214" r="3" fill="#10a37f"/>
+
+  <!-- Other emails (muted) -->
+  <line x1="232" y1="244" x2="568" y2="244" stroke="#f3f4f6"/>
+  <circle cx="260" cy="270" r="14" fill="#dbeafe"/>
+  <text x="260" y="274" font-size="11" font-weight="800" fill="#1e40af" text-anchor="middle">B</text>
+  <text x="285" y="266" font-size="10" font-weight="600" fill="#6b7280">Newsletter</text>
+  <text x="285" y="282" font-size="10" fill="#9ca3af">Tin tức tuần này…</text>
+  <line x1="232" y1="296" x2="568" y2="296" stroke="#f3f4f6"/>
+  <circle cx="260" cy="322" r="14" fill="#fde68a"/>
+  <text x="260" y="326" font-size="11" font-weight="800" fill="#92400e" text-anchor="middle">C</text>
+  <text x="285" y="318" font-size="10" font-weight="600" fill="#6b7280">Bạn bè</text>
+  <text x="285" y="334" font-size="10" fill="#9ca3af">Hẹn cuối tuần nhé!</text>
+
+  <!-- Preview / info card -->
+  <rect x="232" y="356" width="336" height="92" fill="#f9fafb"/>
+  <text x="252" y="378" font-size="9" font-weight="700" fill="#10a37f">XEM NHANH</text>
+  <text x="252" y="396" font-size="11" fill="#111827">"Kế hoạch của bạn sẽ không được làm mới"</text>
+  <text x="252" y="412" font-size="10" fill="#6b7280">Bạn vẫn có quyền truy cập gói Plus đến hết</text>
+  <text x="252" y="426" font-size="10" fill="#6b7280">ngày 12/06/2026. Cảm ơn bạn đã dùng thử!</text>
+  <text x="252" y="442" font-size="9" font-weight="700" fill="#2563eb">Mở email →</text>
+
+  <!-- Home indicator -->
+  <rect x="350" y="458" width="100" height="4" rx="2" fill="#111827"/>
+</svg>

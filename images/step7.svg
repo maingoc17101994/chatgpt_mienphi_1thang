@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'Inter','Segoe UI',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg7" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fee2e2"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+    <filter id="sh7" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg7)"/>
+  <!-- Dim background page -->
+  <rect x="40" y="40" width="720" height="420" rx="14" fill="#ffffff" opacity=".55"/>
+
+  <!-- Modal -->
+  <rect x="140" y="60" width="520" height="380" rx="16" fill="#ffffff" stroke="#e5e7eb" filter="url(#sh7)"/>
+  <!-- Close x -->
+  <g transform="translate(625 78)" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round">
+    <line x1="0" y1="0" x2="12" y2="12"/>
+    <line x1="12" y1="0" x2="0" y2="12"/>
+  </g>
+
+  <!-- Sad emoji -->
+  <circle cx="400" cy="120" r="28" fill="#fef3c7" stroke="#f59e0b"/>
+  <circle cx="392" cy="115" r="2" fill="#92400e"/>
+  <circle cx="408" cy="115" r="2" fill="#92400e"/>
+  <path d="M390 132 Q400 124 410 132" stroke="#92400e" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <text x="400" y="175" font-size="18" font-weight="800" fill="#111827" text-anchor="middle">Chúng tôi rất tiếc khi bạn rời đi</text>
+  <text x="400" y="196" font-size="12" fill="#6b7280" text-anchor="middle">Trước khi hủy, bạn có muốn thử một gói tiết kiệm hơn không?</text>
+
+  <!-- Go plan suggestion -->
+  <rect x="180" y="220" width="440" height="92" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+  <rect x="196" y="234" width="58" height="22" rx="11" fill="#2563eb"/>
+  <text x="225" y="249" font-size="10" font-weight="800" fill="#ffffff" text-anchor="middle">GỢI Ý</text>
+  <text x="196" y="278" font-size="14" font-weight="700" fill="#1e40af">Chuyển sang ChatGPT Go</text>
+  <text x="196" y="296" font-size="11" fill="#1e40af">Chỉ $4.99/tháng — vẫn có GPT-4o với giới hạn cao hơn Free</text>
+  <rect x="490" y="252" width="118" height="36" rx="8" fill="#2563eb"/>
+  <text x="549" y="275" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Đổi sang Go</text>
+
+  <!-- Action row -->
+  <rect x="180" y="340" width="200" height="44" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="280" y="367" font-size="12" font-weight="600" fill="#6b7280" text-anchor="middle">Giữ gói Plus</text>
+
+  <rect x="400" y="340" width="220" height="44" rx="10" fill="#ef4444"/>
+  <text x="510" y="367" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">Từ chối và Hủy</text>
+
+  <!-- Halo on red button -->
+  <rect x="395" y="335" width="230" height="54" rx="14" fill="none" stroke="#ef4444" stroke-width="2" opacity=".45">
+    <animate attributeName="opacity" values=".45;.05;.45" dur="1.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Cursor on red button -->
+  <g transform="translate(520 370)">
+    <path d="M0 0 L0 22 L6 17 L10 26 L14 24 L10 15 L18 14 Z" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  </g>
+
+  <text x="400" y="410" font-size="10" fill="#9ca3af" text-anchor="middle">Bạn vẫn sử dụng Plus đến hết chu kỳ — sẽ không bị tính phí.</text>
+</svg>

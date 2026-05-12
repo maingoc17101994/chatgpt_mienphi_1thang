@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="'Inter','Segoe UI',Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="sh3" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity=".14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+
+  <!-- Card -->
+  <rect x="180" y="50" width="440" height="400" rx="16" fill="#ffffff" stroke="#e5e7eb" filter="url(#sh3)"/>
+
+  <!-- Title -->
+  <text x="400" y="92" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">Thiết lập thanh toán</text>
+  <text x="400" y="112" font-size="11" fill="#6b7280" text-anchor="middle">Bạn sẽ không bị tính phí trong 30 ngày đầu</text>
+
+  <!-- Order summary -->
+  <rect x="210" y="130" width="380" height="56" rx="10" fill="#f0fdf4" stroke="#a7f3d0"/>
+  <text x="225" y="152" font-size="12" font-weight="700" fill="#065f46">ChatGPT Plus</text>
+  <text x="225" y="170" font-size="10" fill="#047857">Dùng thử miễn phí 1 tháng</text>
+  <text x="575" y="161" font-size="14" font-weight="700" fill="#065f46" text-anchor="end">$0.00</text>
+
+  <!-- Form -->
+  <text x="210" y="210" font-size="11" font-weight="600" fill="#374151">Thẻ tín dụng / Ghi nợ</text>
+  <rect x="210" y="220" width="380" height="40" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="225" y="245" font-size="12" font-family="ui-monospace,monospace" fill="#9ca3af">1234 5678 9012 3456</text>
+  <!-- VISA logo -->
+  <rect x="540" y="232" width="36" height="16" rx="2" fill="#1a1f71"/>
+  <text x="558" y="244" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">VISA</text>
+
+  <text x="210" y="285" font-size="11" font-weight="600" fill="#374151">Ngày hết hạn</text>
+  <rect x="210" y="295" width="180" height="40" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="225" y="320" font-size="12" font-family="ui-monospace,monospace" fill="#9ca3af">MM / YY</text>
+
+  <text x="410" y="285" font-size="11" font-weight="600" fill="#374151">CVC</text>
+  <rect x="410" y="295" width="180" height="40" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="425" y="320" font-size="12" font-family="ui-monospace,monospace" fill="#9ca3af">•••</text>
+
+  <text x="210" y="360" font-size="11" font-weight="600" fill="#374151">Tên trên thẻ</text>
+  <rect x="210" y="370" width="380" height="40" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="225" y="395" font-size="12" fill="#9ca3af">NGUYEN VAN A</text>
+
+  <!-- Note -->
+  <text x="400" y="437" font-size="10" fill="#9ca3af" text-anchor="middle">🔒 Thông tin được mã hóa an toàn — bạn KHÔNG bị tính phí lúc này</text>
+
+  <!-- Cursor on card field -->
+  <g transform="translate(280 235)">
+    <path d="M0 0 L0 22 L6 17 L10 26 L14 24 L10 15 L18 14 Z" fill="#111827" stroke="#ffffff" stroke-width="1.5"/>
+  </g>
+</svg>
