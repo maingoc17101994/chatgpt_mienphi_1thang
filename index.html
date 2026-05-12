@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Hướng Dẫn Nhận 1 Tháng ChatGPT Plus Miễn Phí</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">GPT+</div>
+      <div class="brand-text">
+        <h1>ChatGPT Plus</h1>
+        <p>Dashboard Hướng Dẫn</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <p class="nav-section">Tổng quan</p>
+      <a class="nav-item active" href="#overview" data-target="overview">
+        <span class="icon">🏠</span> Trang chính
+      </a>
+      <a class="nav-item" href="#notes" data-target="notes">
+        <span class="icon">📋</span> Lưu ý áp dụng
+      </a>
+
+      <p class="nav-section">Phần 1 — Nhận miễn phí</p>
+      <a class="nav-item" href="#part1" data-target="part1">
+        <span class="icon">🎁</span> 5 bước đăng ký
+      </a>
+
+      <p class="nav-section">Phần 2 — Hủy đăng ký</p>
+      <a class="nav-item" href="#part2" data-target="part2">
+        <span class="icon">🛑</span> Hủy gia hạn
+      </a>
+
+      <p class="nav-section">Tài nguyên</p>
+      <a class="nav-item" href="#prompts" data-target="prompts">
+        <span class="icon">🖼️</span> Prompt tạo ảnh
+      </a>
+      <a class="nav-item" href="#faq" data-target="faq">
+        <span class="icon">❓</span> Câu hỏi thường gặp
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <p>Cập nhật: <span id="lastUpdate"></span></p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="breadcrumb">Dashboard / Hướng dẫn</p>
+        <h2 id="pageTitle">Hướng Dẫn Nhận 1 Tháng ChatGPT Plus Miễn Phí</h2>
+      </div>
+      <div class="topbar-actions">
+        <span class="badge badge-success">● Đang hoạt động</span>
+        <button class="btn btn-primary" id="printBtn">In hướng dẫn</button>
+      </div>
+    </header>
+
+    <!-- OVERVIEW -->
+    <section class="page" id="overview">
+      <div class="stats-grid">
+        <div class="stat-card stat-blue">
+          <div class="stat-icon">🎯</div>
+          <div>
+            <p class="stat-label">Mục tiêu</p>
+            <p class="stat-value">1 tháng Plus</p>
+          </div>
+        </div>
+        <div class="stat-card stat-green">
+          <div class="stat-icon">🆓</div>
+          <div>
+            <p class="stat-label">Chi phí</p>
+            <p class="stat-value">Miễn phí</p>
+          </div>
+        </div>
+        <div class="stat-card stat-purple">
+          <div class="stat-icon">⏱️</div>
+          <div>
+            <p class="stat-label">Thời gian thực hiện</p>
+            <p class="stat-value">~5 phút</p>
+          </div>
+        </div>
+        <div class="stat-card stat-orange">
+          <div class="stat-icon">📌</div>
+          <div>
+            <p class="stat-label">Số bước</p>
+            <p class="stat-value">5 + 2 bước</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card welcome-card">
+        <h3>Chào mừng bạn!</h3>
+        <p>
+          Đây là dashboard hướng dẫn từng bước để nhận ngay 1 tháng sử dụng miễn phí
+          <strong>ChatGPT Plus</strong>. Quy trình bao gồm hai phần chính:
+        </p>
+        <div class="welcome-grid">
+          <div class="welcome-item">
+            <span class="welcome-badge">Phần 1</span>
+            <h4>Đăng ký nhận ưu đãi</h4>
+            <p>Truy cập, chọn gói Plus và kích hoạt 1 tháng dùng thử.</p>
+            <a class="btn btn-outline" href="#part1" data-target="part1">Xem 5 bước →</a>
+          </div>
+          <div class="welcome-item">
+            <span class="welcome-badge welcome-badge-red">Phần 2</span>
+            <h4>Hủy đăng ký trước hạn</h4>
+            <p>Tránh bị tính phí khi kết thúc 1 tháng miễn phí.</p>
+            <a class="btn btn-outline" href="#part2" data-target="part2">Xem cách hủy →</a>
+          </div>
+        </div>
+        <div class="info-banner">
+          <strong>Lưu ý:</strong> Hệ thống hình ảnh minh họa được thiết kế để tạo lại
+          giao diện người dùng thực tế một cách sạch sẽ, không chứa thông tin cá nhân.
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTES -->
+    <section class="page hidden" id="notes">
+      <div class="card">
+        <h3>📋 Lưu ý quan trọng áp dụng</h3>
+        <p>Để đăng ký thành công, tài khoản ChatGPT của bạn phải đáp ứng điều kiện sau:</p>
+        <ul class="check-list">
+          <li>Tài khoản ChatGPT <strong>chưa bao giờ đăng ký Plus</strong> trước đó.</li>
+          <li>Chỉ áp dụng cho <strong>tài khoản mới</strong> hoặc tài khoản miễn phí chưa từng nâng cấp.</li>
+        </ul>
+      </div>
+
+      <div class="card card-warning">
+        <h3>⚠️ Cảnh báo</h3>
+        <ul>
+          <li>Chỉ điền thông tin thẻ, bạn <strong>sẽ KHÔNG bị trừ tiền</strong> tại thời điểm đăng ký.</li>
+          <li>Nên hủy đăng ký <strong>ngay sau khi kích hoạt</strong> để tránh bị tự động gia hạn.</li>
+          <li>Bạn vẫn có thể sử dụng đầy đủ tính năng Plus đến hết chu kỳ 1 tháng.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PART 1 -->
+    <section class="page hidden" id="part1">
+      <div class="part-header part-header-blue">
+        <span class="part-tag">PHẦN 1</span>
+        <h3>Hướng Dẫn Nhận Miễn Phí 1 Tháng</h3>
+        <p>Thực hiện lần lượt 5 bước dưới đây.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="step">
+          <div class="step-number">1</div>
+          <div class="step-body">
+            <h4>Truy cập ChatGPT</h4>
+            <p>Đầu tiên, bạn cần truy cập vào trang web chính thức của ChatGPT.</p>
+            <a class="link-pill" href="https://chatgpt.com/" target="_blank" rel="noopener">
+              👉 https://chatgpt.com/
+            </a>
+            <div class="image-placeholder" data-step="1">
+              <span class="ph-label">Hình ảnh minh họa 1</span>
+              <p>Màn hình giao diện chính ChatGPT sạch sẽ, với một con chuột đang trỏ vào nút "Ưu đãi miễn phí" trên thanh bên hoặc banner.</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A realistic photo of a modern smartphone or desktop computer screen displaying the clean official ChatGPT chat page. A user's mouse cursor is hovering over a prominent, inviting "Free Trial Offer" button or notification banner. Warm, contemporary domestic or office environment background bokeh.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-number">2</div>
+          <div class="step-body">
+            <h4>Truy cập ưu đãi miễn phí</h4>
+            <p>Khi đã ở giao diện chính, hãy tìm và nhấn vào nút <strong>"Ưu đãi miễn phí"</strong> (thường nằm ở thanh bên trái hoặc góc trên).</p>
+            <div class="image-placeholder" data-step="2">
+              <span class="ph-label">Hình ảnh minh họa 2</span>
+              <p>Bảng so sánh các gói đăng ký của ChatGPT (Free, Plus, Pro). Gói "Plus" (1 Tháng Miễn Phí) được làm nổi bật với nút "Dùng thử miễn phí" được trỏ vào.</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A realistic close-up of a smartphone screen showing a professional, clean-designed comparison chart of ChatGPT subscription plans: Free, Plus (with "1 Month Free Trial" highlighted), and Pro. A mouse cursor is about to click the "Start Free Trial" button on the Plus card. Clean UI design.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-number">3</div>
+          <div class="step-body">
+            <h4>Nhấn nhận ưu đãi miễn phí</h4>
+            <p>Hệ thống sẽ hiển thị các gói. Tại thẻ gói <strong>Plus</strong> (hiển thị "1 Tháng Miễn Phí"), hãy nhấn nút <strong>"Nhận ưu đãi miễn phí"</strong> (hoặc nút tương đương).</p>
+            <div class="image-placeholder" data-step="3">
+              <span class="ph-label">Hình ảnh minh họa 3</span>
+              <p>Trang thiết lập thanh toán. Có một con chuột đang trỏ vào trường nhập liệu cho Thẻ tín dụng/Ghi nợ.</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A realistic close-up of a smartphone screen displaying the standard payment setup page within the ChatGPT interface. A mouse cursor is positioned over the "Credit/Debit Card" input fields. Clear Vietnamese text labels for the fields. Trustworthy and inviting UI feel.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-number">4</div>
+          <div class="step-body">
+            <h4>Điền thông tin thanh toán</h4>
+            <p>Hệ thống yêu cầu xác nhận phương thức thanh toán.</p>
+            <div class="info-banner info-banner-blue">
+              <strong>Lưu ý quan trọng:</strong>
+              <ul>
+                <li>Chỉ điền thông tin, bạn sẽ <strong>KHÔNG bị trừ tiền</strong> vào lúc này.</li>
+                <li>Áp dụng cho thẻ <strong>VISA</strong>.</li>
+              </ul>
+            </div>
+            <div class="image-placeholder" data-step="4">
+              <span class="ph-label">Hình ảnh minh họa 4</span>
+              <p>Màn hình xác nhận đăng ký thành công với dấu tích xanh lớn và tiêu đề "Chào mừng đến với Plus!"</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A photograph of a smartphone or desktop screen showing a successful registration confirmation page. A large green checkmark icon is prominently displayed at the top center. The Vietnamese text reads "ĐĂNG KÝ THÀNH CÔNG!" and "Chào mừng đến với ChatGPT Plus!". A primary blue button at the bottom says "BẮT ĐẦU SỬ DỤNG". Clean design.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step-number">5</div>
+          <div class="step-body">
+            <h4>Hoàn tất</h4>
+            <p>Chúc mừng bạn đã hoàn thành việc nhận 1 tháng miễn phí ChatGPT Plus. Bây giờ, bạn có thể trải nghiệm các tính năng cao cấp như:</p>
+            <ul class="check-list">
+              <li>Phản hồi nhanh hơn và không bị giới hạn.</li>
+              <li>Trải nghiệm sớm các tính năng mới thử nghiệm.</li>
+            </ul>
+            <div class="success-banner">
+              👉 Kể từ lúc này, tài khoản của bạn đã được mở khóa <strong>gói Plus</strong>.
+            </div>
+            <div class="image-placeholder" data-step="5">
+              <span class="ph-label">Hình ảnh minh họa 5</span>
+              <p>Giao diện Plus sạch sẽ, với một con chuột đang trỏ vào nút "Cài đặt".</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A photograph of a desktop screen showing the active ChatGPT Plus account dashboard. A prominent "Plus User" badge is visible next to the generic avatar. A mouse cursor is hovering over the "Settings" icon (a gear). Clean and professional look.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <div class="navigation-cta">
+        <p>Tiếp theo: Đừng quên hủy đăng ký để tránh bị tính phí!</p>
+        <a class="btn btn-primary" href="#part2" data-target="part2">Đến Phần 2 — Hủy đăng ký →</a>
+      </div>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="page hidden" id="part2">
+      <div class="part-header part-header-red">
+        <span class="part-tag">PHẦN 2</span>
+        <h3>Hủy Thanh Toán (Hủy Đăng Ký)</h3>
+        <p>Hủy ngay sau khi kích hoạt để tránh bị tính phí sau 1 tháng.</p>
+      </div>
+
+      <div class="card card-warning">
+        <h3>⚠️ Lưu ý trước khi hủy</h3>
+        <ul>
+          <li>Hủy <strong>ngay lập tức</strong> để tránh gia hạn/trừ tiền vào tháng sau.</li>
+          <li>Bạn <strong>vẫn tiếp tục được sử dụng tính năng Plus</strong> trong vòng 1 tháng cho đến khi hết hạn.</li>
+        </ul>
+      </div>
+
+      <div class="timeline">
+        <article class="step step-red">
+          <div class="step-number">1</div>
+          <div class="step-body">
+            <h4>Vào Cài đặt → Thanh toán → Hủy gói</h4>
+            <p>Để bắt đầu quy trình hủy, hãy vào phần Cài đặt và chọn mục Thanh toán.</p>
+            <ol class="ordered-list">
+              <li>Truy cập <strong>CÀI ĐẶT</strong> (Settings).</li>
+              <li>Chọn <strong>Thanh toán</strong> (Billing).</li>
+              <li>Tìm đến gói Plus và nhấn nút <strong>Hủy gói</strong> (Cancel).</li>
+            </ol>
+            <div class="image-placeholder" data-step="6">
+              <span class="ph-label">Hình ảnh minh họa 6</span>
+              <p>Trang cài đặt thanh toán với một con chuột đang trỏ vào nút Hủy.</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A photograph of a desktop computer screen displaying the "Billing Settings" page within a ChatGPT account. The "Subscription Plan" section shows "Plus Plan (Free Trial)". A user's mouse cursor is positioned directly over the "Cancel" button for the Plus plan. Clean UI.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+
+        <article class="step step-red">
+          <div class="step-number">2</div>
+          <div class="step-body">
+            <h4>Từ chối và Hủy</h4>
+            <p>Hệ thống có thể đưa ra gợi ý chuyển sang gói rẻ hơn (gói Go) thay vì hủy. Hãy từ chối gợi ý này và xác nhận hủy gói Plus.</p>
+            <ol class="ordered-list">
+              <li>Hệ thống hiển thị gợi ý chuyển sang gói rẻ hơn (Go).</li>
+              <li>Hãy nhấn nút <strong>"Từ chối và hủy"</strong> (Decline and Cancel) màu đỏ.</li>
+              <li>Hoàn thành việc hủy gia hạn.</li>
+            </ol>
+            <div class="image-placeholder" data-step="7">
+              <span class="ph-label">Hình ảnh minh họa 7</span>
+              <p>Trang xác nhận hủy với một con chuột đang trỏ vào nút "Từ chối và Hủy" màu đỏ.</p>
+            </div>
+            <details class="prompt-box">
+              <summary>📝 Prompt tạo ảnh (Tiếng Anh)</summary>
+              <blockquote>
+                A photograph of a desktop computer screen displaying a cancellation confirmation dialogue. A headline reads "We're sorry to see you go". Below it is a banner suggesting a "Go Plan" alternative with a "Change to Go" button. A mouse cursor is hovering over a distinct, bold red "Decline and Cancel" button next to the alternative plan banner. Trustworthy and professional.
+              </blockquote>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <div class="card card-success">
+        <h3>✅ Hoàn thành hủy gia hạn</h3>
+        <p>
+          Khi bạn hoàn tất, hệ thống sẽ hiển thị một trang xác nhận việc hủy đăng ký đã thành công.
+          Bạn vẫn có quyền truy cập đầy đủ các tính năng của gói cho đến hết chu kỳ hiện tại.
+          Bạn cũng sẽ nhận được một email xác nhận việc hủy đăng ký.
+        </p>
+        <div class="img-grid">
+          <div class="image-placeholder" data-step="8">
+            <span class="ph-label">Hình ảnh minh họa 8</span>
+            <p>Trang cài đặt thanh toán đã được cập nhật, hiển thị "Gói Plus (Đã hủy)".</p>
+          </div>
+          <div class="image-placeholder" data-step="9">
+            <span class="ph-label">Hình ảnh minh họa 9</span>
+            <p>Email xác nhận hủy, hiển thị nội dung "Kế hoạch của bạn sẽ không được làm mới".</p>
+          </div>
+        </div>
+        <details class="prompt-box">
+          <summary>📝 Prompt tạo ảnh hoàn thành (Tiếng Anh)</summary>
+          <blockquote>
+            A realistic close-up photograph of a smartphone screen showing a cancellation confirmation email from ChatGPT (generic sender name like "ChatGPT"). The email subject is clearly readable as "ChatGPT - Your Plan Will Not Renew". The clean design. Warm background bokeh.
+          </blockquote>
+        </details>
+      </div>
+    </section>
+
+    <!-- PROMPTS -->
+    <section class="page hidden" id="prompts">
+      <div class="card">
+        <h3>🖼️ Bộ prompt tạo ảnh minh họa</h3>
+        <p>Tổng hợp 9 prompt Tiếng Anh có thể dán vào các công cụ AI tạo ảnh (Midjourney, DALL·E, Imagen, v.v.).</p>
+      </div>
+
+      <div class="prompts-grid" id="promptsGrid"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="page hidden" id="faq">
+      <div class="card">
+        <h3>❓ Câu hỏi thường gặp</h3>
+        <details class="faq-item" open>
+          <summary>Tôi có bị trừ tiền khi đăng ký dùng thử không?</summary>
+          <p>Không. Tại bước nhập thẻ, bạn chỉ cần xác thực phương thức thanh toán. Bạn sẽ chỉ bị tính phí khi hết 1 tháng miễn phí nếu chưa hủy đăng ký.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Sau khi hủy, tôi có còn được dùng gói Plus không?</summary>
+          <p>Có. Bạn vẫn dùng đầy đủ tính năng Plus đến hết chu kỳ 1 tháng đã đăng ký.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Tài khoản đã từng có Plus có dùng được không?</summary>
+          <p>Không. Ưu đãi chỉ áp dụng cho tài khoản chưa từng đăng ký gói Plus.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Loại thẻ nào được hỗ trợ?</summary>
+          <p>Hướng dẫn này áp dụng cho thẻ VISA. Các loại thẻ khác có thể hỗ trợ tùy chính sách của OpenAI tại thời điểm đăng ký.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> ChatGPT Plus Tutorial Dashboard · Dashboard tĩnh, không thu thập dữ liệu người dùng.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
